@@ -7,6 +7,7 @@ public class Administrador {
     private String nombre;
     private String usuario;
     private String contrasenha;
+    
 
     public Administrador(int idAdministrador, String nombre, String usuario, String contrasenha) {
         this.idAdministrador = idAdministrador;
